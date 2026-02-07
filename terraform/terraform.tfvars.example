@@ -1,0 +1,18 @@
+participants = [
+  "alice",
+  "bob",
+  "charlie",
+  "diana",
+]
+
+workshop_domain = "workshop.example.com"
+
+cloudflare_zone_id   = "your-cloudflare-zone-id"
+cloudflare_api_token = "your-cloudflare-api-token"
+
+ssh_public_key = "ssh-ed25519 AAAA... instructor@laptop"
+
+flavor_name = "d2-2"
+image_name  = "Ubuntu 24.04"
+
+workshop_services = ["cloud", "vault", "search", "monitor"]
